@@ -82,7 +82,7 @@ New plan to support .stl files: I'm going to integrate a Python script that is g
 
 new plan: with some external help now in stl file plan
 
-
+Turns out reading raw stl files like my friend suggested is wildly inefficent stl files are literaly thousands of triangles and one can easily have 50K triangles which means around 1 million tokens which means with my DGX spark which literaly only has 75 tokens per second max is going to take 3 hours to read it and then 5 hours to make a resonse and by then i owuld probably get an out of memory error or session timed out and even with prompt predicting which speeds it up to max 6k tokens per second it doens't change the fact that it woudl take hours to make a response
 
 
 
