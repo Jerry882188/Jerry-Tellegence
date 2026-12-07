@@ -33,7 +33,7 @@ Okay i setup nemoclaw + vllm +qwen 3.6 nvfp4 which is a 35 billion parameter moe
 OH MY GOD MAKING A CLIENT IS SO HARD TO CONNECT I tried to make it an html file and make it be able to be opened on any where and what 
 
 8/2/26
-for some reason it keeps giving errors and it turns out edge just blocks any https request a file trys to make
+for some reason it keeps giving errors and it turns out edge just blocks any https request a file trys to make yeah kind of makes sense imagine how suspicious a random file on your computer is trying to make an https request
 
 8/4/26 
 IT WORRKS uses client that calls ngrok tunnel that is connected to vllm no nemoclaw running qwen 3.6 kind of slow though
@@ -45,27 +45,28 @@ how about let's use Ollama and nemotron-3 super to get the full capability of th
 OH MY GOD OLLAMA IS SO FREAKING ANNOYING WONT ACCEPT NEMOTRON 3 SUPER 
 
 8/12/26
-OH MY GOD FINALLY I GOT OLLAMA RUNNING WAIT WHAT THE HELL WHY IS IT SO FREAKING SLOW 
+OH MY GOD FINALLY I GOT OLLAMA RUNNING WAIT WHAT THE HELL WHY IS IT SO FREAKING SLOW turns out ollama isn't built for the DGX spark IT DOESN'T KNOW HOW TO USE it properly AND IT THINKS THAT THE VRAM AND RAM IS SPERATE UNAWARE THAT THE RAM US UNIFIED AND LITERALY COPIES IT BEFORE SENDING IT TO THE GPU RAHTER THAN DIRECTLY SENDING IT WHAT THE HELL IT LITERALY TAKES 5 MINUTES TO REPLY TO HI AND LITERALY TIMES OUT ON MATH PROBLEMS
 
 8/13/26
-NEW PLAN USE TRT-LLM 
+NEW PLAN USE TRT-LLM CUS ATLEAST SOMETHING KNOWS THAT THE MEMORY IS UNIFIED 
 
 8/20/26
 OH MY GOD I GOT TRT LLM AND NEMOTRON 3 SUPER RUNNIGN BUT I STILL CANT GET THE FREAKING CLIENT TO WORK.
 
-
-
+8/29 
+OHHHH MY GOD I JUST LEARNED SECURITY VULNERABILITIES WITH LOCAL MODELS at least I'm not using nemoclaw and ollama so I'm immune from that vulnerability BUT MY TRT LLM IS EXPOSED TO THE INTERNET but hey ill jsut use NeMo guardrails 
+8/30 
+i setup NeMo guardrails
 
 11/25/26
-NAH SCREW THIS THIS IS TOO COMPLICATED I'M REMOVING TRT LLM AND REAPLCING IT WITH THE ORIGNAL NEMOCLAW + VLLM + QWEN3.6 
+NAH SCREW THIS THIS IS TOO COMPLICATED LITEALY HAD TO INSTALL SO MUCH DEPENDENCIES MAKE SO MUCH CHANGES JSUT FOR EXTREMLY UNDERWHELMING RESULTS well I'm not hating on trt llm or nemotron 3 super its actually much smarter and much more powerful just that I CAN'T HANDLE IT ANYMORE I'M NOT A TEAM OF ENGINEERS AT A STARTUP IM A RANDOM HIGH SCHOOL FRESHMAN DOING STUFF OUT OF BOREDOM also it HORDS ram like 95 percent already used literally at idle it says 100 gb used out of 128 gb idle I'M REMOVING TRT LLM AND REAPLCING IT WITH THE ORIGNAL NEMOCLAW + VLLM + QWEN3.6 
 now I actually think investing in the DGX Spark was worth it apparently, it now costs almost 7k YAYY WE GOT IT BACK AT MSRP 
 
 11/26 
-YESSSSSSS I GOT IT LINKED OT A DISCORD BOT AND NOW ITS ON MY DISCORD CHANNEL.
+YESSSSSSS I GOT IT LINKED OT A DISCORD BOT AND NOW ITS ON MY DISCORD CHANNEL. also no need for NeMo guardrails cus nemoclaw got the security vulnerabilities handled also i got latest nemoclaw + vllm no old nemoclaw + ollama vulnerability
 
 12/6
 so yeah I'm now making the .stl file supporter cus back in the summer my friend wanted it to support .stl files because many online either suck or are behind a paywall. 
-
 
 
 
