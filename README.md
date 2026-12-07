@@ -80,7 +80,7 @@ So yeah I'm now making the .stl file supporter cus back in the summer my friend 
 12/7 
 New plan to support .stl files: I'm going to integrate a Python script that is going to convert .stl files into their exact dimensions, planes, etc and a couple of reference PNGs, and the model is going to output a script to create the new .stl files. 
 
-
+new plan: with some external help now in stl file plan
 
 
 
