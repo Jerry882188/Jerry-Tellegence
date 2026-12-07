@@ -59,8 +59,10 @@ oh my god ngrok has a 1mb limit so yeah new plan cloudfare tunnel
 OHHHH MY GOD I JUST LEARNED SECURITY VULNERABILITIES WITH LOCAL MODELS at least I'm not using nemoclaw and ollama so I'm immune from that vulnerability BUT MY TRT LLM IS EXPOSED TO THE INTERNET but hey ill jsut use NeMo guardrails 
 8/30 
 i setup NeMo guardrails
+BRO THIS IS SOO COMPLICATED THIS IS FIX AFTER FIX AFTER FIX AFTER FIX I PROBABLY SHOULD HAVE STAYED WITH THE ORIGNAL ONE I LITERALY MOVED FROM IT BECAUSE IT WAS SLOW AND NOW IM DOWN A RABBIT HOLE AND MY MOM WANTS ME TO FOCUS ON SCHOOL WHEN IT STARTS
 
 11/25/26
+okay thanksgiving break FINALLY FREEDOM
 NAH SCREW THIS THIS IS TOO COMPLICATED LITEALY HAD TO INSTALL SO MUCH DEPENDENCIES MAKE SO MUCH CHANGES JSUT FOR EXTREMLY UNDERWHELMING RESULTS well I'm not hating on trt llm or nemotron 3 super its actually much smarter and much more powerful just that I CAN'T HANDLE IT ANYMORE I'M NOT A TEAM OF ENGINEERS AT A STARTUP IM A RANDOM HIGH SCHOOL FRESHMAN DOING STUFF OUT OF BOREDOM also it HORDS ram like 95 percent already used literally at idle it says 100 gb used out of 128 gb idle I'M REMOVING TRT LLM AND REAPLCING IT WITH THE ORIGNAL NEMOCLAW + VLLM + QWEN3.6 
 now I actually think investing in the DGX Spark was worth it apparently, it now costs almost 7k YAYY WE GOT IT BACK AT MSRP 
 
