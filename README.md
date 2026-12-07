@@ -1,6 +1,5 @@
 So it looks like you want to use my ai. Just to let you know it might not be as fast doesn't support files yet but will in the future also it doesn't know current events. 
 I JUST CAN'T GIVE ALL OF THOSE PERKS BECAUSE IT GOING TO COST MONEY SINCE MY PC + AI ACCELERATOR SETUP ALREADY COSTED 4699 USD
-https://discord.gg/C3HBtqWu6
 
 history i should have documented this a much much long time ago because this would have been good for my colledge applications but here we are.
 
@@ -53,6 +52,9 @@ NEW PLAN USE TRT-LLM CUS ATLEAST SOMETHING KNOWS THAT THE MEMORY IS UNIFIED
 8/20/26
 OH MY GOD I GOT TRT LLM AND NEMOTRON 3 SUPER RUNNIGN BUT I STILL CANT GET THE FREAKING CLIENT TO WORK.
 
+8/21
+oh my god ngrok has a 1mb limit so yeah new plan cloudfare tunnel
+
 8/29 
 OHHHH MY GOD I JUST LEARNED SECURITY VULNERABILITIES WITH LOCAL MODELS at least I'm not using nemoclaw and ollama so I'm immune from that vulnerability BUT MY TRT LLM IS EXPOSED TO THE INTERNET but hey ill jsut use NeMo guardrails 
 8/30 
@@ -63,6 +65,7 @@ NAH SCREW THIS THIS IS TOO COMPLICATED LITEALY HAD TO INSTALL SO MUCH DEPENDENCI
 now I actually think investing in the DGX Spark was worth it apparently, it now costs almost 7k YAYY WE GOT IT BACK AT MSRP 
 
 11/26 
+new plan no more ngrok or cloudfare or custom clients I COULD HAVE USED DISCORD FROM THE FIRST PLACE but at least now i know 
 YESSSSSSS I GOT IT LINKED OT A DISCORD BOT AND NOW ITS ON MY DISCORD CHANNEL. also no need for NeMo guardrails cus nemoclaw got the security vulnerabilities handled also i got latest nemoclaw + vllm no old nemoclaw + ollama vulnerability
 
 12/6
