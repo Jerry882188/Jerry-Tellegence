@@ -1,0 +1,5 @@
+Input (Discord): You upload an .stl file and type a request (like "make the base 10mm wider" or "add a mounting hole on top") in your Discord channel.
+2. Pre-Processing (Python): A Python script intercepts the file, measures its exact bounding-box dimensions and planes, and snaps 4–6 angled screenshots (PNGs) of the 3D object so the AI doesn't have to read raw triangle math.
+3. Generation (Qwen 3.6 on vLLM): Your local Qwen model looks at the screenshots, the exact measurements, and your prompt, then writes a Python CAD script (build123d or CadQuery) to build or modify the part.
+4. Auto-Verification Loop: Your backend runs that generated script to create a new .stl, renders fresh screenshots of the result, and feeds them back to Qwen to double-check that nothing is floating, misaligned, or broken. If it looks wrong, Qwen fixes its own code and tries again.
+5. Delivery: Once verified, the Discord bot sends the final, ready-to-print .stl file right back into your chat.**
