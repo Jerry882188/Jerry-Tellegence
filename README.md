@@ -1,8 +1,6 @@
 I HATE THIS NAME, JERRY-TELLEGENCE, BECAUSE MY FRIEND LITERALLY FORCED ME TO NAME IT THIS 
 
-
-So it looks like you want to use my AI. Just to let you know, it might not be as fast, B 
-I JUST CAN'T GIVE ALL OF THOSE PERKS BECAUSE IT'S GOING TO COST MONEY, SINCE MY PC + AI ACCELERATOR SETUP ALREADY COST 4699 USD
+to see the full development timeline and my future plans, go to TimeLine file
 
 
 
