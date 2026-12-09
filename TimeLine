@@ -68,6 +68,9 @@ Now I actually think investing in the DGX Spark was worth it; apparently, it now
 New plan: no more ngrok or Cloudflare or custom clients. I COULD HAVE USED DISCORD FROM THE FIRST PLACE, but at least now I know 
 YESSSSSSS I GOT IT LINKED OT A DISCORD BOT, AND NOW IT'S ON MY DISCORD CHANNEL. Also, no need for NeMo guardrails cus Nemoclaw got the security vulnerabilities handled. Also, I got the latest Nemoclaw + vLLM, not the old Nemoclaw + Ollama vulnerability
 
+11/27 
+More improvements I added Tavily API to it yes only 1000 free api calls per month but STILL API CALLS IS API CALLS 
+
 12/6
 So yeah I'm now making the .stl file supporter cus back in the summer my friend wanted it to support .stl files because many online either suck or are behind a paywall. 
 
